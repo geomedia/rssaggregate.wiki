@@ -1,11 +1,11 @@
 Here is the list of missing libraries that need to be installed manually.
 
-#Available:
+##Available:
 - MySQL JDBC Driver
 - PostgreSQL JDBC Driver
 - JAX-RS 2.0
 
-#Missing libraries:
+##Missing libraries:
 - jstl11
 - lOUtil APACHE
 - jDOM1
@@ -25,6 +25,6 @@ Here is the list of missing libraries that need to be installed manually.
 - Apache_Commun_BeansUtil
 - reflexion
 
-#Broken reference:
+##Broken reference:
 - activemq-client-5.9-SNAPSHOT.jar
 - tomcat-juli-adapters.jar
