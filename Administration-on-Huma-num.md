@@ -15,7 +15,7 @@ The scripts that enable to start and stop the server are located in `/sites/geom
 ## Logs
 
 In order to print and follow in real-time a log file `file.log`, type the following command:
-    ``$ tail -f file.log``
+    ```$ tail -f file.log```
 
 ### Production
 
