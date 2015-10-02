@@ -2,7 +2,7 @@
 
 ### Production (prod)
 
-You have to access to the [tomcat administration space](http://geomedia.huma-num.fr/manager/) in order to use the restarter application provided by Huma-num.
+You have to access to the [tomcat administration space](http://geomedia.huma-num.fr/manager/) in order to use the restarter application provided by Huma-Num.
 
 Restarting the application manually is complicated, since the scripts present in the directory `/sites/geomedia/resource/tomcat/prod/bin` do not enable to deploy the application on the cluster and launch an instance on the ssh machine which will not be accessible from the outside.
 
@@ -27,7 +27,7 @@ To modify its behavior, please refer to [*log4j* documentation](http://logging.a
 Important logs (infos and error) are stored inside `/sites/geomedia/adonis/RSSAgregate/log/`; *log4j* compresses them everyday.
 
 The file `/sites/geomedia/wwww/log/wrapper.log` enables to follow in real-time the activity.
-Huma-num purges this files automatically, and only important events are kept.
+Huma-Num purges this files automatically, and only important events are kept.
 
 ### Development
 
@@ -37,4 +37,4 @@ It uses the same principle. The main log is the file `/sites/geomedia/www/tomcat
 
 ### Dumping the database
 
-Huma-num dumps regularly the databases into the directory `/sites/geomedia/resource/dump/`. You should download regularly these files to store them on RIATE's hard drives (?). Dumps are produced every night, and are kept for 21 days.
+Huma-Num dumps regularly the databases into the directory `/sites/geomedia/resource/dump/`. You should download regularly these files to store them on RIATE's hard drives (?). Dumps are produced every night, and are kept for 21 days.
