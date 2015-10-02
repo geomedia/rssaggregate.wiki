@@ -26,7 +26,7 @@ To modify its behavior, please refer to [*log4j* documentation](http://logging.a
 
 Important logs (infos and error) are stored inside `/sites/geomedia/adonis/RSSAgregate/log/`; *log4j* compresses them everyday.
 
-Fhe file `/sites/geomedia/wwww/log/wrapper.log` enables to follow in real-time the activity.
+The file `/sites/geomedia/wwww/log/wrapper.log` enables to follow in real-time the activity.
 Huma-num purges this files automatically, and only important events are kept.
 
 ### Development
