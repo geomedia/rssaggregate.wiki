@@ -13,4 +13,5 @@
     - `~/resource/RSSAgregatOLD`: **another double of RSSAgregate**
     - `~/resource/tomcat`: tomcat servers
     - `~/resource/apache-tomcat-7.0.42`: serveur running the prod version of RSSAgregate
-    - `~/resource/apache-tomcat-7.0.42/webapps`: contains the applications executed by the server. **How to configure the server to launch these applications? Is this automatic?**
+        - `~/resource/apache-tomcat-7.0.42/webapps`: contains web applications (.war) executed by the server, in particular RSSAgregate. **How to configure the server to launch these applications? Is this automatic?**
+        - `~/resource/apache-tomcat-7.0.42/webapps/RSSAggregate`: equivalent to `rssaggregate/web` directory **need to diff**
