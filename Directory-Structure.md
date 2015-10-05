@@ -1,7 +1,7 @@
 `/sites/geomedia`: geomedia project root directory (=`~`)
 
 - `~/adonis`: 
-    - `/sites/geomedia/adonis/RSSAgregate`:
+    - `~/adonis/RSSAgregate`:
 
 - `~/resource`: 
     - `~/resource/cron`: scripts to restart automatically the tomcat server (dev and prod) as well as to monitor the application
