@@ -1,4 +1,4 @@
-`/sites/geomedia`: geomedia project root directory
+`/sites/geomedia`: geomedia project root directory (=`~`)
 
 - `~/adonis`: 
     - `/sites/geomedia/adonis/RSSAgregate`:
