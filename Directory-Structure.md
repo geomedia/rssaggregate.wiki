@@ -9,4 +9,8 @@
     - `~/resource/init`: scripts to manually start/stop/kill the tomcat server. Only works for dev (to manage the prod server, use the GUI manager).
     - `~/resource/log`: contains logs of http connections
     - `~/resource/order`: **unknown**
-    - `~/resource/RSSAgregate`: **to check: probably the dev version of RSSAgregate***
+    - `~/resource/RSSAgregate`: **to check: probably the dev version of RSSAgregate**
+    - `~/resource/RSSAgregatOLD`: **another double of RSSAgregate**
+    - `~/resource/tomcat`: tomcat servers
+    - `~/resource/apache-tomcat-7.0.42`: serveur running the prod version of RSSAgregate
+    - `~/resource/apache-tomcat-7.0.42/webapps`: contains the applications executed by the server. ** How to configure the server to launch these applications? Is this automatic? **
