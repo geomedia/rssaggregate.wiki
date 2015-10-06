@@ -41,7 +41,7 @@ In french...
 # Structure des répertoires
 
 ## Rôle de /sites/geomedia/adonis/RSSAgregate (resp. /sites/geomedia/adonis/RSSAgregate/installTGE.sh)
-Le script intallTGE.sh ne manipule que trois fichiers, qu'il copie dans le répertoire de la web application. Quel est le rôle des autres fichiers présent dans le répertoire RSSAgregate? Y-a-t-il des fichiers qui sont générés par l'application? Est-ce essentiel de garder l'ensemble du contenu de ces répertoires?
+Le script intallTGE.sh ne manipule que trois fichiers, qu'il copie dans le répertoire de la web application. Quel est le rôle des autres fichiers présents dans le répertoire RSSAgregate? Y-a-t-il des fichiers qui sont générés par l'application? Est-ce essentiel de garder l'ensemble du contenu de ces répertoires?
 
 ## /sites/geomedia/resource/RSSAgregatOLD
 Doit-on garder ce répertoire?
