@@ -35,7 +35,8 @@ In french...
 
 ### Prod 
 
-    Passer par l'interface de gestion
+    Passer par l'interface de gestion.
+    Question: 
 
 
 # Structure des répertoires
@@ -55,4 +56,4 @@ dev.geomedia.huma-num.fr pointe vers `/sites/geomedia/www/web_dev/index.html`
 geomedia.huma-num.fr ne pointe pas vers `/sites/geomedia/www/web_main/index.html`. Pourquoi?
 Au lieu de ça, geomedia.huma-num.fr redirige vers http://geomedia.huma-num.fr/admin/users/login, qui est introuvable (404). Ne vaudrait-il mieux pas rediriger vers http://geomedia.huma-num.fr/RSSAgregate/index, ou, au pire vers `/sites/geomedia/www/web_main/index.html`, que je redirigerais vers http://geomedia.huma-num.fr/RSSAgregate/index le cas échéant?
 
-Autre 
+
