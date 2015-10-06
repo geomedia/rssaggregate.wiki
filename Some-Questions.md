@@ -7,7 +7,7 @@ Est-il possible de vérifier que la procédure est complète et correcte?
 ## Stopper le serveur
 ### Dev
 
-    `$/sites/geomedia/resource/init/tomcat_dev.sh stop`
+    $/sites/geomedia/resource/init/tomcat_dev.sh stop
 
 ### Prod 
 
@@ -26,14 +26,14 @@ Passer par l'interface de gestion
 ## Exécuter le script
 
 ### Dev
-    `/sites/geomedia/resource/RSSAgregate/installTGE.sh`
+    /sites/geomedia/resource/RSSAgregate/installTGE.sh
 
 ### Prod
-`/sites/geomedia/adonis/RSSAgregate/installTGE.sh`
+    /sites/geomedia/adonis/RSSAgregate/installTGE.sh
 
 ## Relancer le serveur
 
-`$/sites/geomedia/resource/init/tomcat_dev.sh stop`
+    $/sites/geomedia/resource/init/tomcat_dev.sh stop
 
 ### Prod 
 
