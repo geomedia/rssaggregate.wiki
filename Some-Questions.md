@@ -26,10 +26,10 @@ Passer par l'interface de gestion
 ## Exécuter le script
 
 ### Dev
-    /sites/geomedia/resource/RSSAgregate/installTGE.sh
+    $/sites/geomedia/resource/RSSAgregate/installTGE.sh
 
 ### Prod
-    /sites/geomedia/adonis/RSSAgregate/installTGE.sh
+    $/sites/geomedia/adonis/RSSAgregate/installTGE.sh
 
 ## Relancer le serveur
 
