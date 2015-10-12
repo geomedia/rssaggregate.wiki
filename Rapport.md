@@ -11,7 +11,8 @@ https://github.com/clem87/RSSAgregat
 - J'ai effectué un fork à partir de cette seconde version, afin de pouvoir apporter des modifications si nécessaires.
 https://github.com/geomedia/rssaggregate_old
 - Après analyse, il semblerait que le HEAD du master de https://github.com/clem87/RSSAgregat et de la version fournie par Hugues soient les mêmes. Dans ce cas, j'utiliserai préférentiellement la version https://github.com/geomedia/rssaggregate .
-- **Problème**: il est impossible de savoir si cette version est bien celle qui est actuellement utilisée par le serveur. Les sources ne sont pas stockées sur le serveur geomedia. De surcroît, cette version semblant comporter des erreurs, je me pose des questions quant à sa stabilité.
+- Le projet geomediamapper (scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git)sur la gforge inria **ne contient pas** les sources de RSSAgregate.
+- **Problème**: il est impossible de savoir à quelle version correspond celle qui est actuellement utilisée par le serveur (la dernière où une itération précédenteà. Les sources ne sont pas stockées sur le serveur geomedia. De surcroît, la version que l'on m'a fournie comportant des erreurs, je me pose des questions quant à sa stabilité.
 
 ### Compilation
 
@@ -27,4 +28,6 @@ L'exécution de l'application a été un échec sur le serveur de dev.
 - Dans le cas où l'on remplace le fichier RSSAgregate.war ainsi que le dossier RSSAgregate situés dans le dossier webapps du serveur tomcat de développement, à partir de la version https://github.com/geomedia/rssaggregate, et après avoir mis à jour les fichiers de configuration avec le script installTGE.sh, l'erreur obtenue est la suivante:
 - Dans le cas où l'on remplace le fichier RSSAgregate.war uniquement, et après avoir mis à jour les fichiers de configuration avec le script installTGE.sh, l'erreur obtenue est la suivante:
 
+### Exécution sur pawnee
 
+J'ai discuté avec Angelika qui m'a expliqué avoir réussi à faire tourner RSSAgregate sur sa machine pawnee, moyennant quelques ajustements des fichiers de configuration. Il est intéressant de noter que l'application n'a pas été recompilée mais que le binaire
