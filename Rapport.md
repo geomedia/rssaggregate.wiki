@@ -11,8 +11,8 @@ https://github.com/clem87/RSSAgregat
 - J'ai effectué un fork à partir de cette seconde version, afin de pouvoir apporter des modifications si nécessaires.
 https://github.com/geomedia/rssaggregate_old
 - Après analyse, il semblerait que le HEAD du master de https://github.com/clem87/RSSAgregat et de la version fournie par Hugues soient les mêmes. Dans ce cas, j'utiliserai préférentiellement la version https://github.com/geomedia/rssaggregate .
-- Le projet geomediamapper (scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git)sur la gforge inria **ne contient pas** les sources de RSSAgregate.
-- **Problème**: il est impossible de savoir à quelle version correspond celle qui est actuellement utilisée par le serveur (la dernière où une itération précédenteà. Les sources ne sont pas stockées sur le serveur geomedia. De surcroît, la version que l'on m'a fournie comportant des erreurs, je me pose des questions quant à sa stabilité.
+- Le projet geomediamapper (scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git) sur la gforge inria **ne contient pas** les sources de RSSAgregate.
+- **Problème**: il est impossible de savoir à quelle version correspond celle qui est actuellement utilisée par le serveur (la dernière où une itération précédente). Les sources ne sont pas stockées sur le serveur geomedia. De surcroît, la version que l'on m'a fournie comportant des erreurs, je me pose des questions quant à sa stabilité.
 
 ### Compilation
 
