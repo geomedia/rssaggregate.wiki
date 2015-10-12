@@ -34,24 +34,48 @@ J'ai discuté avec Angelika qui m'a expliqué avoir réussi à faire tourner RSS
 
 Voici les informations pour se connecter à la base de données sur pawnee:
 
-Changer d'utilisateur :
+####Changer d'utilisateur :
     
     $ sudo -i -u postgres
 
-Lancer postgresql :
+####Lancer postgresql :
     
     $ psql
 
-Se connecter à la base :
+####Se connecter à la base :
 
     \c "TGBase"
 
-Lister les bases disponibles :
+####Lister les bases disponibles :
 
     \dt
 
-Effectuer une requête sql (exemple):
+####Effectuer une requête sql (exemple):
 
     select * from flux
 
-Quitter
+####Quitter
+
+    \q
+
+##Investigation sur la rupture de collecte
+
+### Relation entre les ruptures et les erreurs générées par l'application
+L'interface Geomedia permet de retrouver facilement les ruptures, caractérisées par une grande proportion d'incident de collectes. Néanmoins, ces dernières ne sont pas concomitante avec des erreurs générées par l'application (exceptions). L'application ne semble pas, à priori, être dans un état d'erreur.
+
+### Comparaison entre deux exécutions
+L'exécution de RSSAgregate sur deux serveurs différents a montré qu'un flux pouvait être interrompu sur l'une des versions mais pas sur l'autre:
+
+Exemple avec ces deux flux, interrompus le 28 Mars 2015 sur geomedia, mais pas sur pawnee
+> Thanh Nien (news - english version) (VNM) - International
+> Thanh Nien (news - english version) (VNM) - General
+Après vérification, l'url était toujours valide.
+
+### Rupture totale?
+Une hypothèse était que l'application plante, et que c'est le redémarrage journalier du serveur qui permet de relancer l'application. Néanmoins, selon Angelika,
+- dans les périodes de grosses ruptures, certains items sont encore collectés
+- certaines ruptures durent plus de 24 h.
+Cela infirme cette hypothèse.
+
+### Influence du serveur
+Selon Angelika, l'impact des ruptures est bien moindre sur pawnee que sur geomedia.
