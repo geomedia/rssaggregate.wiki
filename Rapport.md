@@ -68,7 +68,9 @@ L'exécution de RSSAgregate sur deux serveurs différents a montré qu'un flux p
 
 Exemple avec ces deux flux, interrompus le 28 Mars 2015 sur geomedia, mais pas sur pawnee
 > Thanh Nien (news - english version) (VNM) - International
+
 > Thanh Nien (news - english version) (VNM) - General
+
 Après vérification, l'url était toujours valide.
 
 ### Rupture totale?
@@ -79,3 +81,16 @@ Cela infirme cette hypothèse.
 
 ### Influence du serveur
 Selon Angelika, l'impact des ruptures est bien moindre sur pawnee que sur geomedia.
+
+### Script de détection des ruptures
+Huma-num a développé un script envoyant un mail à chaque incident de collecte. Cela permet de vérifier que les ruptures ne sont pas des problèmes d'assignation de dates.
+
+## Autres problèmes rencontrés
+
+### Dates de publication
+
+Il semble que pour certains flux, aucune date n'est récupérée alors qu'une date est bien disponible dans le flux rss lors d'un accès direct via le site html.
+
+### Dédoublonnage
+
+Le mécanisme de dédoublonnage semble bugué: il reste apparemment des items doubles dans la base de données. Cependant, cela peut être dû à de légères différences dans les champs.
