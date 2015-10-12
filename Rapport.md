@@ -10,7 +10,7 @@ https://github.com/geomedia/rssaggregate
 https://github.com/clem87/RSSAgregat
 - J'ai effectué un fork à partir de cette seconde version, afin de pouvoir apporter des modifications si nécessaires.
 https://github.com/geomedia/rssaggregate_old
-- Après analyse, il semblerait que le HEAD du master de https://github.com/clem87/RSSAgregat et de la version fournie par Hugues soient les mêmes.
+- Après analyse, il semblerait que le HEAD du master de https://github.com/clem87/RSSAgregat et de la version fournie par Hugues soient les mêmes. Dans ce cas, j'utiliserai préférentiellement la version https://github.com/geomedia/rssaggregate .
 - **Problème**: il est impossible de savoir si cette version est bien celle qui est actuellement utilisée par le serveur. Les sources ne sont pas stockées sur le serveur geomedia. De surcroît, cette version semblant comporter des erreurs, je me pose des questions quant à sa stabilité.
 
 ### Compilation
