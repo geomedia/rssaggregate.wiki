@@ -77,6 +77,7 @@ Après vérification, l'url était toujours valide.
 Une hypothèse était que l'application plante, et que c'est le redémarrage journalier du serveur qui permet de relancer l'application. Néanmoins, selon Angelika,
 - dans les périodes de grosses ruptures, certains items sont encore collectés
 - certaines ruptures durent plus de 24 h.
+
 Cela infirme cette hypothèse.
 
 ### Influence du serveur
