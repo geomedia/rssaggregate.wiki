@@ -30,4 +30,26 @@ L'exécution de l'application a été un échec sur le serveur de dev.
 
 ### Exécution sur pawnee
 
-J'ai discuté avec Angelika qui m'a expliqué avoir réussi à faire tourner RSSAgregate sur sa machine pawnee, moyennant quelques ajustements des fichiers de configuration. Il est intéressant de noter que l'application n'a pas été recompilée mais que le binaire
+J'ai discuté avec Angelika qui m'a expliqué avoir réussi à faire tourner RSSAgregate sur sa machine pawnee, moyennant quelques ajustements des fichiers de configuration. Il est intéressant de noter que l'application n'a pas été recompilée mais que le binaire a été récupéré à partir du serveur geomedia.
+
+Voici les informations pour se connecter à la base de données sur pawnee:
+
+Changer d'utilisateur :
+    $ sudo -i -u postgres
+
+Lancer postgresql :
+    $ psql
+
+Se connecter à la base :
+
+    \c "TGBase"
+
+Lister les bases disponibles :
+
+    \dt
+
+Effectuer une requête sql (exemple):
+
+    select * from flux
+
+Quitter
