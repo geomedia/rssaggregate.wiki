@@ -35,9 +35,11 @@ J'ai discuté avec Angelika qui m'a expliqué avoir réussi à faire tourner RSS
 Voici les informations pour se connecter à la base de données sur pawnee:
 
 Changer d'utilisateur :
+    
     $ sudo -i -u postgres
 
 Lancer postgresql :
+    
     $ psql
 
 Se connecter à la base :
