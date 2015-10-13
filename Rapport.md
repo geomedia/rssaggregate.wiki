@@ -8,7 +8,7 @@
 https://github.com/geomedia/rssaggregate
 - J'ai eu accès à une seconde version, un peu tardivement, qui a été mise en ligne par le développeur de l'application:
 https://github.com/clem87/RSSAgregat
-- J'ai effectué un fork à partir de cette seconde version, afin de pouvoir apporter des modifications si nécessaires.
+- J'ai effectué un fork à partir de cette seconde version, afin de pouvoir apporter des modifications si nécessaire.
 https://github.com/geomedia/rssaggregate_old
 - Après analyse, il semblerait que le HEAD du master de https://github.com/clem87/RSSAgregat et de la version fournie par Hugues soient les mêmes. Dans ce cas, j'utiliserai préférentiellement la version https://github.com/geomedia/rssaggregate .
 - Le projet geomediamapper (scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git) sur la gforge inria **ne contient pas** les sources de RSSAgregate.
@@ -61,7 +61,7 @@ Voici les informations pour se connecter à la base de données sur pawnee:
 ##Investigation sur la rupture de collecte
 
 ### Relation entre les ruptures et les erreurs générées par l'application
-L'interface Geomedia permet de retrouver facilement les ruptures, caractérisées par une grande proportion d'incident de collectes. Néanmoins, ces dernières ne sont pas concomitante avec des erreurs générées par l'application (exceptions). L'application ne semble pas, à priori, être dans un état d'erreur.
+L'interface Geomedia permet de retrouver facilement les ruptures, caractérisées par une grande proportion d'incidents de collecte. Néanmoins, ces dernières ne sont pas concomitantes avec des erreurs générées par l'application (exceptions). L'application ne semble pas, à priori, être dans un état d'erreur.
 
 ### Comparaison entre deux exécutions
 L'exécution de RSSAgregate sur deux serveurs différents a montré qu'un flux pouvait être interrompu sur l'une des versions mais pas sur l'autre:
