@@ -18,7 +18,7 @@ https://github.com/geomedia/rssaggregate_old
 
 Les versions qui m'ont été fournies sont des projets NetBeans. Néanmoins, après import, ces dernières ne compilaient pas: 
 
-- Toutes les bibliothèques (.jar) nécessaires à la compilation du projet étaient manquantes. J'ai pu corriger ce problème en téléchargeant ces bibliothèques qui étaient présentes serveur geomedia, en les réimportant et en les intégrant au dépôt git.
+- Toutes les bibliothèques (.jar) nécessaires à la compilation du projet étaient manquantes (https://github.com/geomedia/rssaggregate/wiki/Missing-Libraries). J'ai pu corriger ce problème en téléchargeant ces bibliothèques qui étaient présentes serveur geomedia, en les réimportant et en les intégrant au dépôt git.
 - Il subsiste des erreurs dans les classes de test. Elles ne sont pas critiques et j'ai donc commenté les sections en question afin de permettre la compilation. Décommenter les sections et corriger ces erreurs avant de lancer les tests.
 
 ### Exécution
