@@ -42,7 +42,13 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
 4. Compile: Select the *Source Packages* by clicking with your mouse. *Run > Clean and Build Project (RSSAgregate)*.
 
-5) Modify the configuration files.
-- 
+5. Modify the configuration files. Replace [version] by prod (for the product version of your application) or dev (for the development version) in the following commands.
+    - `config/[version]/configuration`. Specify the following fields:
+        - `SERVER`: address of the ssh server hosting the tomcat server and the application
+        - `USER`: user name to access to `SERVER`
+        - `WEBAPPS`: path for the web applications on the ssh server
+        - `REMOTE_DIST`: path where installing RSSAgregate.war
+        - `REMOTE_WEB`: path where installing the web site
+    - 
 
 
