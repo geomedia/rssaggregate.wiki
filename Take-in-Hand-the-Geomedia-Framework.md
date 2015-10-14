@@ -14,6 +14,8 @@ The current state of this application is accessible from the the following repos
 
 https://github.com/geomedia/rssaggregate
 
+**You should use this version**.
+
 A former version is hosted by the original developer, Clement Rillon:
 
 https://github.com/clem87/RSSAgregat
