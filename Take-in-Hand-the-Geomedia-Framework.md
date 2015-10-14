@@ -46,9 +46,9 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
     - `config/[version]/configuration`. Specify the following fields:
         - `SERVER`: address of the ssh server hosting the tomcat server and the application
         - `USER`: user name to access to `SERVER`
-        - `WEBAPPS`: path for the web applications on the ssh server
-        - `REMOTE_DIST`: path where installing RSSAgregate.war
-        - `REMOTE_WEB`: path where installing the web site
+        - `WEBAPPS`: location of the web applications on the ssh server
+        - `REMOTE_DIST`: path where to install RSSAgregate.war
+        - `REMOTE_WEB`: path where to install the web site
     - 
 
 
