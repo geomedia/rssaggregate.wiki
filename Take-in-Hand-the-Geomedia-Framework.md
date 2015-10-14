@@ -1,6 +1,6 @@
 This guide is mainly destined to the future developers working on Geomedia's applications.
 
-#Environment
+#Sources
 
 ##Git repositories
 
@@ -27,3 +27,7 @@ This version should not be used anymore.
 The rest of the documents and programs associated with the Geomedia project are accessible on the [Inria GForge](https://gforge.inria.fr/). You should ask for an access to the geomediamapper project to its administrators. Once this access provided, you will be able to clone the following repository (replace [user] by your user name):
 
     $git clone git+ssh://[user]scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git
+
+##Work on RSSAgregate
+
+RSSAgregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start to take in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add informations in this wiki ;-)
