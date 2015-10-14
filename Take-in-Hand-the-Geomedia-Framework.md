@@ -34,10 +34,14 @@ RSSAgregate repository contains a NetBeans project, which can be easily imported
 
 The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
-1) Download NetBeans: https://netbeans.org/downloads/ . You must select at least the Java EE version (or all).
-2) Install NetBeans. Take care of installing the Tomcat Server, since the application has some dependencies to it.
-3) Open NetBeans. Open RSSAgregate: *File > Open Project*
-4) Compile: Select the *Source Packages* by clicking with your mouse. *Run > Clean and Build Project (RSSAgregate)*
+1. Download NetBeans: https://netbeans.org/downloads/ . You must select at least the Java EE version (or all).
+
+2. Install NetBeans. Take care of installing the Tomcat Server, since the application has some dependencies to it.
+
+3. Open NetBeans. Open RSSAgregate: *File > Open Project*.
+
+4. Compile: Select the *Source Packages* by clicking with your mouse. *Run > Clean and Build Project (RSSAgregate)*.
+
 5) Modify the configuration files.
 - 
 
