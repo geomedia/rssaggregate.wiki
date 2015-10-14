@@ -30,4 +30,4 @@ The rest of the documents and programs associated with the Geomedia project are 
 
 ##Work on RSSAgregate
 
-RSSAgregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start to take in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add informations in this wiki :;-)
+RSSAgregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start to take in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
