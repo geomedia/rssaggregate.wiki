@@ -4,7 +4,7 @@ This guide is mainly destined to the future developers working on Geomedia's app
 
 ##Git repositories
 
-The geomedia applications and documents are located on several git repositories.
+The geomedia applications and documents are located on several git repositories. You must install git and clone the following repositories.
 
 ###RSSAgregate
 
@@ -24,4 +24,6 @@ This version should not be used anymore.
 
 ###Geomedia
 
-The rest of the documents and programs associated with the Geomedia project are accessible on the [Inria GForge](https://gforge.inria.fr/)
+The rest of the documents and programs associated with the Geomedia project are accessible on the [Inria GForge](https://gforge.inria.fr/). You should ask for an access to the geomediamapper project to its administrators. Once this access provided, you will be able to clone the following repository (replace [user] by your user name):
+
+    $git clone git+ssh://[user]scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git
