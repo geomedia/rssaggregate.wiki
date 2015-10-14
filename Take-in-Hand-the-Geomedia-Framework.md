@@ -8,7 +8,7 @@ The geomedia applications and documents are located on several git repositories.
 
 ###RSSAgregate
 
-This is the main Geomedia's application. We distinguish the Java application itself, which collects the RSS news and store them into a database, and the web site, which provides the users and the administrators with an interface to access to the retrieved flows and configure them.
+This is the main Geomedia's application. We distinguish the Java application itself, which collects the RSS news and stores them into a database, and the web site, which provides the users and the administrators with an interface to access to the retrieved flows and configure them.
 
 The current state of this application is accessible from the the following repository:
 
@@ -19,3 +19,7 @@ A former version is hosted by the original developer, Clement Rillon:
 https://github.com/clem87/RSSAgregat
 
 This version should not be used anymore.
+
+###Geomedia
+
+The rest of the documents and programs associated with the Geomedia project are accessible on the [Inria GForge](https://gforge.inria.fr/)
