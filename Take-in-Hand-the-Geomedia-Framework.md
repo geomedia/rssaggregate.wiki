@@ -1,0 +1,21 @@
+This guide is mainly destined to the future developers working on Geomedia's applications.
+
+#Environment
+
+##Git repositories
+
+The geomedia applications and documents are located on several git repositories.
+
+###RSSAgregate
+
+This is the main Geomedia's application. We distinguish the Java application itself, which collects the RSS news and store them into a database, and the web site, which provides the users and the administrators with an interface to access to the retrieved flows and configure them.
+
+The current state of this application is accessible from the the following repository:
+
+https://github.com/geomedia/rssaggregate
+
+A former version is hosted by the original developer, Clement Rillon:
+
+https://github.com/clem87/RSSAgregat
+
+This version should not be used anymore.
