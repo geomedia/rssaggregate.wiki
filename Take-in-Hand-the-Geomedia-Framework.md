@@ -40,7 +40,7 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
 3) Open NetBeans. Open RSSAgregate: *File > Open Project*
 
-4) Compile: Select the *Source Packages*. *Run > Clean and Build Project (RSSAgregate)*
+4) Compile: Select the *Source Packages* by clicking with your mouse. *Run > Clean and Build Project (RSSAgregate)*
 
 
 
