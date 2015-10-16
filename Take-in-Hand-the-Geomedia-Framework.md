@@ -51,7 +51,7 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
         - `REMOTE_WEB`: path where to install the web site
     - `config/[version]/context.xml`. The line that is the most susceptible to be modified is the following:
 
-       "<Environment name="confpath" type="java.lang.String" value="[value]" description="Define where to find the configuration files"/>"
+       `<Environment name="confpath" type="java.lang.String" value="[value]" description="Define where to find the configuration files"/>`
 
 Fill the field `value` with the path where are located the configuration files used by the application. An example of this repository is located in `config/[version]/example`, and it can be uploaded manually on the server if it is not present anymore.
     - `config/[version]/persistence.xml`. The lines that are the most susceptible to be modified are the following:
