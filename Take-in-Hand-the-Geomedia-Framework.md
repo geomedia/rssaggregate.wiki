@@ -54,4 +54,11 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
     `<Environment name="confpath" type="java.lang.String" value="[value]" description="Define where to find the configuration files"/>`
 
 Fill the field `value` with the path where are located the configuration files used by the application. An example of this repository is located in `config/[version]/example`, and it can be uploaded manually on the server if it is not present anymore.
+    - `config/[version]/persistence.xml`. The lines that are the most susceptible to be modified are the following:
 
+      `<property name="javax.persistence.jdbc.driver" value="org.postgresql.Driver"/>`
+      `<property name="javax.persistence.jdbc.url" value="jdbc:postgresql://[value]"/>`
+      `<property name="javax.persistence.jdbc.user" value="[value]"/>`
+      `<property name="javax.persistence.jdbc.password" value="[value]"/>`
+
+Fill the fields by replacing [value] with the information required to access to the database.
