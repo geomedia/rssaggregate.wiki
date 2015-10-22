@@ -61,7 +61,7 @@ Modify the configuration files. Replace [version] by prod (for the product versi
 Path: `config/[version]/configuration`. Specify the following fields:
 - `SERVER`: address of the ssh server hosting the tomcat server and the application
 - `USER`: user name to access to `SERVER`
-- `WEBAPPS`: location of the web applications on the ssh server
+- `WEBAPPS`: location of the web applications on the tomcat server
 - `REMOTE_DIST`: path where to install rssaggregate.war
 - `REMOTE_WEB`: path where to install the web site
 
@@ -100,3 +100,40 @@ Path: `config/[version]/log4j.properties`. Fill the fields by replacing [value] 
     log4j.appender.ERRFILEAPPENDER.file=[value]/err.log
     ...
     log4j.appender.GENLOGAPPENDER.file=[value]/general.log
+
+### Advanced configuration files
+
+**These files are supposed to be in the directory pointed by `context.xml`**. An example of them is given by `config/[version]/example`. 
+- `conf.properties` contains global settings.
+- `servicedef.xml` enables to manage the task scheduling.
+- `mailconf.properties` enables to manage the mailing service. 
+
+## Install the application
+
+First, it is better to shutdown the tomcat server that will host the application, to prevent it to start during the upload. Please refer to the tomcat server documentation.
+For the dev version, a script is available to shutdown and start the server.
+
+Connect to the geomedia server by replacing [user] by your user nam:
+    $ ssh [user]@mygrid.huma-num.fr
+
+Execute the following script to shutdown the server:
+    $ ~/resource/init/tomcat_dev.sh stop
+    $ exit
+
+For the prod version, you should ask Huma-Num to shutdown the server.
+
+You can now upload the application.
+
+Change the directory, since the script has to be executed from here.
+    $ cd scripts
+Upload the dev or prod version (replace [version] by dev or prod)
+    $ ./push.sh [version]
+
+You can now connect to the geomedia and relaunch the server (for the dev version).
+    $ ssh [user]@mygrid.huma-num.fr
+    $ ~/resource/init/tomcat_dev.sh start
+    $ exit
+
+or ask Huma-Num to start the server (prod version).
+
+
