@@ -49,22 +49,27 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
         - `WEBAPPS`: location of the web applications on the ssh server
         - `REMOTE_DIST`: path where to install rssaggregate.war
         - `REMOTE_WEB`: path where to install the web site
-    - `config/[version]/context.xml`. The line that is the most susceptible to be modified is the following:
+    - `config/[version]/context.xml`. Fill the field `value` with the path where are located the configuration files used by the application. An example of this repository is located in `config/[version]/example`, and it can be uploaded manually on the server if it is not present anymore.
 
        `<Environment name="confpath" type="java.lang.String" value="[value]" description="Define where to find the configuration files"/>`
-Fill the field `value` with the path where are located the configuration files used by the application. An example of this repository is located in `config/[version]/example`, and it can be uploaded manually on the server if it is not present anymore.
-    - `config/[version]/persistence.xml`. The lines that are the most susceptible to be modified are the following:
+
+    - `config/[version]/persistence.xml`. Fill the fields by replacing [value] with the information required to access to the database.
 
       <property name="javax.persistence.jdbc.driver" value="org.postgresql.Driver"/>
       <property name="javax.persistence.jdbc.url" value="jdbc:postgresql://[value]"/>
       <property name="javax.persistence.jdbc.user" value="[value]"/>
       <property name="javax.persistence.jdbc.password" value="[value]"/>
 
-Fill the fields by replacing [value] with the information required to access to the database.
-    -`config/[version]/log4j.xml`. 
+    -`config/[version]/log4j.xml`. Fill the fields by replacing [value] with the path where error log files have to be generated.
 
     <appender name="file" class="org.apache.log4j.rolling.RollingFileAppender" >
     <!--<param name="threshold" value="info"/>-->  
     <rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
     <param name="FileNamePattern" value="[value]/error.log.%d{yyyy-MM-dd}.gz"/>
     <param name="ActiveFileName" value="[value]/error.log"/> 
+
+    -`config/[version]/log4j.properties`. Fill the fields by replacing [value] with the path where general and error log files have to be generated (can be different).
+
+    log4j.appender.ERRFILEAPPENDER.file=/sites/geomedia/resource/log/dev/err.log
+    ...
+    log4j.appender.GENLOGAPPENDER.file=/sites/geomedia/resource/log/dev/general.log
