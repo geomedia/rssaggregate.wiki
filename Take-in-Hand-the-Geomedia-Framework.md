@@ -6,7 +6,9 @@ This guide is mainly destined to the future developers working on Geomedia's app
 
 The geomedia applications and documents are located on several git repositories. You must install git and clone the following repositories.
 
-###RSSAgregate
+###rssaggregate
+
+< Note: The name of the application has changed from RSSAgregate to rssaggregate (october 2015).
 
 This is the main Geomedia's application. We distinguish the Java application itself, which collects the RSS news and stores them into a database, and the web site, which provides the users and the administrators with an interface to access to the retrieved flows and configure them.
 
