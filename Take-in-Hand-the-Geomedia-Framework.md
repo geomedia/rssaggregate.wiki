@@ -97,6 +97,6 @@ Path: `config/[version]/log4j.xml`. Fill the fields by replacing [value] with th
 
 Path: `config/[version]/log4j.properties`. Fill the fields by replacing [value] with the path where general and error log files have to be generated (can be different).
 
-    log4j.appender.ERRFILEAPPENDER.file=/sites/geomedia/resource/log/dev/err.log
+    log4j.appender.ERRFILEAPPENDER.file=[value]/err.log
     ...
-    log4j.appender.GENLOGAPPENDER.file=/sites/geomedia/resource/log/dev/general.log`
+    log4j.appender.GENLOGAPPENDER.file=[value]/general.log
