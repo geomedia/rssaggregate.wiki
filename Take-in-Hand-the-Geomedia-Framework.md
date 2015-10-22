@@ -28,9 +28,9 @@ The rest of the documents and programs associated with the Geomedia project are 
 
     $git clone git+ssh://[user]scm.gforge.inria.fr//gitroot/geomediamapper/geomediamapper.git
 
-##Work on RSSAgregate
+##Work on rssaggregate
 
-RSSAgregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start to take in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
+rssaggregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start to take in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
 
 The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
@@ -38,16 +38,16 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
 2. Install NetBeans. Take care of installing the Tomcat Server, since the application has some dependencies to it.
 
-3. Open NetBeans. Open RSSAgregate: *File > Open Project*.
+3. Open NetBeans. Open rssaggregate: *File > Open Project*.
 
-4. Compile: Select the *Source Packages* by clicking with your mouse. *Run > Clean and Build Project (RSSAgregate)*.
+4. Compile: Select the *Source Packages* by clicking with your mouse. *Run > Clean and Build Project (rssaggregate)*.
 
 5. Modify the configuration files. Replace [version] by prod (for the product version of your application) or dev (for the development version) in the following commands.
     - `config/[version]/configuration`. Specify the following fields:
         - `SERVER`: address of the ssh server hosting the tomcat server and the application
         - `USER`: user name to access to `SERVER`
         - `WEBAPPS`: location of the web applications on the ssh server
-        - `REMOTE_DIST`: path where to install RSSAgregate.war
+        - `REMOTE_DIST`: path where to install rssaggregate.war
         - `REMOTE_WEB`: path where to install the web site
     - `config/[version]/context.xml`. The line that is the most susceptible to be modified is the following:
 
@@ -62,3 +62,4 @@ Fill the field `value` with the path where are located the configuration files u
       <property name="javax.persistence.jdbc.password" value="[value]"/>
 
 Fill the fields by replacing [value] with the information required to access to the database.
+    -`config/[version]/log4j.xml`. 
