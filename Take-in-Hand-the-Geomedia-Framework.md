@@ -113,10 +113,12 @@ Path: `config/[version]/log4j.properties`. Fill the fields by replacing [value] 
 First, it is better to shutdown the tomcat server that will host the application, to prevent it to start during the upload. Please refer to the tomcat server documentation.
 For the dev version, a script is available to shutdown and start the server.
 
-Connect to the geomedia server by replacing [user] by your user nam:
+Connect to the geomedia server by replacing [user] by your user name:
+
     $ ssh [user]@mygrid.huma-num.fr
 
 Execute the following script to shutdown the server:
+
     $ ~/resource/init/tomcat_dev.sh stop
     $ exit
 
