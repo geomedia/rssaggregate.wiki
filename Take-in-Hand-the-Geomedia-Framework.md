@@ -125,11 +125,15 @@ For the prod version, you should ask Huma-Num to shutdown the server.
 You can now upload the application.
 
 Change the directory, since the script has to be executed from here.
+
     $ cd scripts
-Upload the dev or prod version (replace [version] by dev or prod)
+
+Upload the dev or prod version (replace [version] by dev or prod):
+
     $ ./push.sh [version]
 
 You can now connect to the geomedia and relaunch the server (for the dev version).
+
     $ ssh [user]@mygrid.huma-num.fr
     $ ~/resource/init/tomcat_dev.sh start
     $ exit
