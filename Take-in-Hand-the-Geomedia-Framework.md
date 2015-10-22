@@ -55,10 +55,10 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
     - `config/[version]/persistence.xml`. Fill the fields by replacing [value] with the information required to access to the database.
 
-      <property name="javax.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+      `<property name="javax.persistence.jdbc.driver" value="org.postgresql.Driver"/>
       <property name="javax.persistence.jdbc.url" value="jdbc:postgresql://[value]"/>
       <property name="javax.persistence.jdbc.user" value="[value]"/>
-      <property name="javax.persistence.jdbc.password" value="[value]"/>
+      <property name="javax.persistence.jdbc.password" value="[value]"/>`
 
     - `config/[version]/log4j.xml`. Fill the fields by replacing [value] with the path where error log files have to be generated.
 
