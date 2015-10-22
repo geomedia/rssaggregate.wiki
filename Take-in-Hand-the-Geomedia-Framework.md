@@ -63,3 +63,9 @@ Fill the field `value` with the path where are located the configuration files u
 
 Fill the fields by replacing [value] with the information required to access to the database.
     -`config/[version]/log4j.xml`. 
+
+    <appender name="file" class="org.apache.log4j.rolling.RollingFileAppender" >
+    <!--<param name="threshold" value="info"/>-->  
+    <rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+    <param name="FileNamePattern" value="[value]/error.log.%d{yyyy-MM-dd}.gz"/>
+    <param name="ActiveFileName" value="[value]/error.log"/> 
