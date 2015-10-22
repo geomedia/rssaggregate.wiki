@@ -62,14 +62,14 @@ The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20)
 
     - `config/[version]/log4j.xml`. Fill the fields by replacing [value] with the path where error log files have to be generated.
 
-    <appender name="file" class="org.apache.log4j.rolling.RollingFileAppender" >
+    `<appender name="file" class="org.apache.log4j.rolling.RollingFileAppender" >
     <!--<param name="threshold" value="info"/>-->  
     <rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
     <param name="FileNamePattern" value="[value]/error.log.%d{yyyy-MM-dd}.gz"/>
-    <param name="ActiveFileName" value="[value]/error.log"/> 
+    <param name="ActiveFileName" value="[value]/error.log"/>` 
 
     - `config/[version]/log4j.properties`. Fill the fields by replacing [value] with the path where general and error log files have to be generated (can be different).
 
-    log4j.appender.ERRFILEAPPENDER.file=/sites/geomedia/resource/log/dev/err.log
+    `log4j.appender.ERRFILEAPPENDER.file=/sites/geomedia/resource/log/dev/err.log
     ...
-    log4j.appender.GENLOGAPPENDER.file=/sites/geomedia/resource/log/dev/general.log
+    log4j.appender.GENLOGAPPENDER.file=/sites/geomedia/resource/log/dev/general.log`
