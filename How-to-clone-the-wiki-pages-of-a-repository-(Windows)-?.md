@@ -2,7 +2,7 @@ First of all, be sure that GitHub's desktop manager is installed on your machine
 https://desktop.github.com/
 
 Go to the GitHub page of the repository you want to clone. Let's use this repository as an example:
-https://github.com/geomedia/rssaggregate
+https://github.com/geomedia/rssaggregate .
 Copy its url adress.
 
 Open Git Shell, the terminal emulator that is provided with GitHub's desktop manager.
