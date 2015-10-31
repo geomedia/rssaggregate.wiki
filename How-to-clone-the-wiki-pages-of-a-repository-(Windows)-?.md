@@ -11,7 +11,7 @@ Example:
 
     $ cd C:\Directory_1\Directory_2\Directory_3\
 
-Once you have done this, type
+Once you have done this, type:
 
     $ git clone [url].wiki.git
 
