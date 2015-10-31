@@ -9,14 +9,14 @@ Open Git Shell, the terminal emulator that is provided with GitHub's desktop man
 Go to the directory where you want to download the wiki. You can use the command `cd`.
 Example:
 
-    cd C:\Directory_1\Directory_2\Directory_3\
+    $ cd C:\Directory_1\Directory_2\Directory_3\
 
 Once you have done this, type
 
-    git clone [url].wiki.git
+    $ git clone [url].wiki.git
 
 In the case of our example, it will give:
 
-    git clone https://github.com/geomedia/rssaggregate.wiki.git
+    $ git clone https://github.com/geomedia/rssaggregate.wiki.git
 
 
