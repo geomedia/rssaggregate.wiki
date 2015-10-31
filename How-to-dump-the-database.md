@@ -15,4 +15,4 @@ For instance:
     prod_2015_10_31.sql
 
 The dumps should be save on the geomedia ssh server in the following repository:
-`resource/dump`
+`sites/geomedia/resource/dump`
