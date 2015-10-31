@@ -5,5 +5,5 @@
 - [ ] Compléter la doc
 - [ ] S'occuper de l'histoire des mots de passe
 - [ ] Extractions : demander à HN de faire un script pour effacer ce qui dépasse d'une semaine
-- [ ] Dump de la DB (demander à Hugues la commande)
+- [x] Dump de la DB (demander à Hugues la commande)
 - [ ] Redemander archivage à HN
