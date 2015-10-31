@@ -1,4 +1,4 @@
-Here is the command you should use to dump the postgresql database:
+On a Linux terminal (we strongly advice to type this command on the geomedia ssh server hosted by Huma-num to take advantage of the bandwidth):
 
     $pg_dump --host=[host] --username=[username] [database_name] > [dump_file_name].sql
 
