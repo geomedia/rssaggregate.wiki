@@ -15,7 +15,7 @@ Once you have done this, type:
 
     $ git clone [url].wiki.git
 
-In the case of our example, it will give:
+In the case of our example, it gives:
 
     $ git clone https://github.com/geomedia/rssaggregate.wiki.git
 
