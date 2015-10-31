@@ -13,3 +13,6 @@ Regarding the [dump_file_name] field, we have set a convention:
 For instance:
 
     prod_2015_10_31.sql
+
+The dumps should be save on the geomedia ssh server in the following repository:
+`resource/dump`
