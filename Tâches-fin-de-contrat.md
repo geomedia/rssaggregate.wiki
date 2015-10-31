@@ -1,9 +1,9 @@
-- [] Envoyer les lignes de commande pour récupérer la doc
-- [] Désactiver l'envoi de mails automatique (gros mails journaliers)
-- [] Demander à HN de désactiver le monitor.php d'ici quelques semaines
-- [] Document récapitulatif de l'expertise (reprendre le ppt) (en word de préférence)
-- [] Compléter la doc
-- [] S'occuper de l'histoire des mots de passe
-- [] Extractions : demander à HN de faire un script pour effacer ce qui dépasse d'une semaine
-- [] Dump de la DB (demander à Hugues la commande)
-- [] Redemander archivage à HN
+- [ ] Envoyer les lignes de commande pour récupérer la doc
+- [ ] Désactiver l'envoi de mails automatique (gros mails journaliers)
+- [ ] Demander à HN de désactiver le monitor.php d'ici quelques semaines
+- [ ] Document récapitulatif de l'expertise (reprendre le ppt) (en word de préférence)
+- [ ] Compléter la doc
+- [ ] S'occuper de l'histoire des mots de passe
+- [ ] Extractions : demander à HN de faire un script pour effacer ce qui dépasse d'une semaine
+- [ ] Dump de la DB (demander à Hugues la commande)
+- [ ] Redemander archivage à HN
