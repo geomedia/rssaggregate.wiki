@@ -6,5 +6,9 @@ https://github.com/geomedia/rssaggregate
 
 Open Git Shell, the terminal emulator that is provided with GitHub's desktop manager.
 Go to the directory where you want to download the wiki. You can use the command `cd`.
+Example:
+
+    cd C:\Directory_1\Directory_2\Directory_3\
+
 
 
