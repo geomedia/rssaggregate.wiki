@@ -1,4 +1,4 @@
-- [ ] Envoyer les lignes de commande pour récupérer la doc
+- [x] Envoyer les lignes de commande pour récupérer la doc
 - [ ] Désactiver l'envoi de mails automatique (gros mails journaliers)
 - [ ] Demander à HN de désactiver le monitor.php d'ici quelques semaines
 - [x] Document récapitulatif de l'expertise (reprendre le ppt) (en word de préférence)
