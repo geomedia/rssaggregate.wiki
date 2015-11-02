@@ -2,7 +2,7 @@
 - [ ] Désactiver l'envoi de mails automatique (gros mails journaliers)
 - [ ] Demander à HN de désactiver le monitor.php d'ici quelques semaines
 - [x] Document récapitulatif de l'expertise (reprendre le ppt) (en word de préférence)
-- [ ] Compléter la doc
+- [x] Compléter la doc
 - [x] S'occuper de l'histoire des mots de passe
 - [ ] Extractions : demander à HN de faire un script pour effacer ce qui dépasse d'une semaine
 - [x] Dump de la DB (demander à Hugues la commande)
