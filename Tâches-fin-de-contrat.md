@@ -3,7 +3,7 @@
 - [ ] Demander à HN de désactiver le monitor.php d'ici quelques semaines
 - [x] Document récapitulatif de l'expertise (reprendre le ppt) (en word de préférence)
 - [ ] Compléter la doc
-- [ ] S'occuper de l'histoire des mots de passe
+- [x] S'occuper de l'histoire des mots de passe
 - [ ] Extractions : demander à HN de faire un script pour effacer ce qui dépasse d'une semaine
 - [x] Dump de la DB (demander à Hugues la commande)
 - [ ] Redemander archivage à HN
