@@ -18,12 +18,6 @@ https://github.com/geomedia/rssaggregate
 
 **You should use this version**.
 
-A former version is hosted by the original developer, Clement Rillon:
-
-https://github.com/clem87/RSSAgregat
-
-This version should not be used anymore.
-
 ###Geomedia
 
 The rest of the documents and programs associated with the Geomedia project are accessible on the [Inria GForge](https://gforge.inria.fr/). You should ask for an access to the geomediamapper project to its administrators. Once this access provided, you will be able to clone the following repository (replace [user] by your user name):
