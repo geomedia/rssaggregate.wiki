@@ -28,7 +28,7 @@ The rest of the documents and programs associated with the Geomedia project are 
 
 ## Netbeans Project dependencies
 
-rssaggregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start taking in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
+rssaggregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start taking in hand the application rapidly. I don't provide any help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
 
 The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20).
 
