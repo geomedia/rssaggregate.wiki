@@ -28,7 +28,7 @@ The rest of the documents and programs associated with the Geomedia project are 
 
 ## Netbeans Project dependencies
 
-rssaggregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start to take in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
+rssaggregate repository contains a NetBeans project, which can be easily imported in NetBeans, to start taking in hand the application rapidly. I don't provide help for other IDE (like Eclipse), but feel free to experiment and add information in this wiki :wink:
 
 The process described here is valid for NetBeans 8.0.2, on Linux (Fedora 20).
 
@@ -38,7 +38,7 @@ Download NetBeans: https://netbeans.org/downloads/ . You must select at least th
 
 ### Install NetBeans
 
-Install NetBeans. Take care of installing the Tomcat Server, since the application has some dependencies to it.
+Install NetBeans. Take care of installing the Tomcat Server, which is necessary. 
 
 ### Compile the project
 
@@ -104,7 +104,7 @@ Path: `config/[version]/log4j.properties`. Fill the fields by replacing [value] 
 
 ## Install the application
 
-First, it is better to shutdown the tomcat server that will host the application, to prevent it to start during the upload. Please refer to the tomcat server documentation.
+First, it is better to shutdown the tomcat server that will host the application, to prevent it from starting during the upload. Please refer to the tomcat server documentation.
 For the dev version, a script is available to shutdown and start the server.
 
 Connect to the geomedia server by replacing [user] by your user name:
@@ -128,7 +128,7 @@ Upload the dev or prod version (replace [version] by dev or prod):
 
     $ ./push.sh [version]
 
-You can now connect to the geomedia and relaunch the server (for the dev version).
+You can now establish a connection and relaunch the server (for the dev version).
 
     $ ssh [user]@mygrid.huma-num.fr
     $ ~/resource/init/tomcat_dev.sh start
